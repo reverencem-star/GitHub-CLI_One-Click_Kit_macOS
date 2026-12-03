@@ -39,3 +39,12 @@ No warranty
 This kit is provided "AS IS", without warranty of any kind. Use at your own risk.
 See Sections 7 and 8 of the LICENSE for the full disclaimer and limitation of
 liability.
+
+--------------------------------------------------------------------------------
+macOS port changes
+--------------------------------------------------------------------------------
+
+This distribution modifies the original Windows kit for macOS. Its original
+Windows documents are preserved in docs/. The macOS launcher and menu are new
+zsh scripts. On macOS, installation and updates use the Homebrew gh formula;
+the original Windows installation instructions above do not apply to this port.

@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -e
+resource_dir="${0:A:h:h}/Resources"
+exec /usr/bin/open -a Terminal "$resource_dir/run-menu.command"
